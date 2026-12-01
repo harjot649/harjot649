@@ -1,0 +1,404 @@
+                            Split block / rep is block,  fixed factors  -Kenward Rogers ddf                            1
+                                                                                   08:46 Tuesday, December 1, 2026
+
+                                                  The Mixed Procedure
+                                                   Model Information               
+
+                                     Data Set                             WORK.DATA
+                                     Dependent Variable                Crudeprotein
+                                     Covariance Structure       Variance Components
+                                     Estimation Method                         REML
+                                     Residual Variance Method               Profile
+                                     Fixed Effects SE Method          Kenward-Roger
+                                     Degrees of Freedom Method        Kenward-Roger
+
+                                                Class Level Information          
+
+                                       Class       Levels  Values                
+                                       --------  --------  ----------------------
+                                       irr              2  NPI PI                
+                                       npk              4  NPK0 NPK20 NPK40 NPK60
+                                       variety          2  J K                   
+                                       rep              8  1 2 3 4 5 6 7 8       
+
+                                                      Dimensions           
+
+                                            Covariance Parameters         4
+                                            Columns in X                 45
+                                            Columns in Z                 88
+                                            Subjects                      1
+                                            Max Obs per Subject         100
+
+                                                Number of Observations          
+
+                                       Number of Observations Read           100
+                                       Number of Observations Used           100
+                                       Number of Observations Not Used         0
+
+                                                   Iteration History                 
+
+                                  Iteration  Evaluations  -2 Res Log Like   Criterion
+                                  ---------  -----------  ---------------  ----------
+                                          0            1     415.41550643            
+                                          1            1     412.34325472  0.03927483
+                                          2            1     410.19850955  0.01896351
+                                          3            1     409.13105389  0.01054810
+                                          4            1     408.52083109  0.00625765
+                                          5            1     408.12536135  0.00388448
+                                          6            1     407.83576227  0.00260616
+                                          7            1     407.58463496  0.00237251
+                                          8            1     407.27284252  0.00246546
+                                          9            2     407.10479503  0.00043192
+                                         10            1     407.01324219  0.00000244
+                                         11            1     407.01274301  0.00000000
+
+                                               Convergence criteria met.
+
+
+                                             Covariance Parameter Estimates
+
+                                             Cov Parm     Estimate
+                                             -----------  --------
+                                             rep            0.8990
+                                             rep*irr        1.6269
+                                             rep*irr*npk    0.5165
+                                             Residual       3.8293
+
+                                                     Fit Statistics          
+
+                                           Statistic                    Value
+                                           ------------------------  --------
+                                           -2 Res Log Likelihood     407.0127
+                                           AIC (Smaller is Better)   415.0127
+                                           AICC (Smaller is Better)  415.5191
+                                           BIC (Smaller is Better)   415.3305
+
+                                             Type 3 Tests of Fixed Effects             
+
+                                Effect             Num DF    Den DF   F Value    Pr > F
+                                ---------------  --------  --------  --------  --------
+                                irr                     1       6.4      0.17    0.6962
+                                npk                     3      30.4      2.16    0.1135
+                                variety                 1      42.0      1.65    0.2061
+                                irr*npk                 3      30.4      3.12    0.0404
+                                npk*variety             3      42.0      1.08    0.3682
+                                irr*variety             1      42.0      1.80    0.1867
+                                irr*npk*variety         3      42.0      0.88    0.4610
+
+                                                  Least Squares Means                       
+                                                       Effect=irr                           
+
+                            irr       Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            NPI        20.0601          0.8409      10.4     23.86    <.0001
+                            PI         19.6781          0.6259       9.2     31.44    <.0001
+
+                                           Differences of Least Squares Means                    
+                                                       Effect=irr                                
+
+                       irr       _irr      Estimate  Standard Error        DF   t Value  Pr > |t|
+                       --------  --------  --------  --------------  --------  --------  --------
+                       NPI       PI          0.3820          0.9349       6.4      0.41    0.6962
+
+                                                  Least Squares Means                       
+                                                       Effect=npk                           
+
+                            npk       Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            NPK0       18.9426          0.6869      14.2     27.58    <.0001
+                            NPK20      19.7520          0.6869      14.2     28.75    <.0001
+                            NPK40      20.3988          0.7182      16.3     28.40    <.0001
+                            NPK60      20.3832          0.7182      16.3     28.38    <.0001
+
+                                           Differences of Least Squares Means                    
+                                                       Effect=npk                                
+
+                       npk       _npk      Estimate  Standard Error        DF   t Value  Pr > |t|
+                       --------  --------  --------  --------------  --------  --------  --------
+                       NPK0      NPK20      -0.8094          0.6285      30.0     -1.29    0.2077
+                       NPK0      NPK40      -1.4562          0.6626      30.6     -2.20    0.0357
+                       NPK0      NPK60      -1.4405          0.6626      30.6     -2.17    0.0375
+                       NPK20     NPK40      -0.6468          0.6626      30.6     -0.98    0.3366
+                       NPK20     NPK60      -0.6312          0.6626      30.6     -0.95    0.3483
+                       NPK40     NPK60       0.0156          0.6752      30.0      0.02    0.9817
+
+                                                  Least Squares Means                       
+                                                     Effect=variety                         
+
+                            variety   Estimate  Standard Error        DF   t Value  Pr > |t|
+                            --------  --------  --------------  --------  --------  --------
+                            J          19.6063          0.6106       8.8     32.11    <.0001
+                            K          20.1319          0.6106       8.8     32.97    <.0001
+
+                                           Differences of Least Squares Means                    
+                                                     Effect=variety                              
+
+                       variety   _variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+                       --------  --------  --------  --------------  --------  --------  --------
+                       J         K          -0.5256          0.4093      42.0     -1.28    0.2061
+
+                                                  Least Squares Means                       
+                                                    Effect=irr*npk                          
+
+                           irr*npk    Estimate  Standard Error        DF   t Value  Pr > |t|
+                           ---------  --------  --------------  --------  --------  --------
+                           NPI NPK0    19.1040          1.0213      23.1     18.71    <.0001
+                           NPI NPK20   21.1040          1.0213      23.1     20.66    <.0001
+                           NPI NPK40   19.9101          1.1040      27.6     18.04    <.0001
+                           NPI NPK60   20.1226          1.1040      27.6     18.23    <.0001
+                           PI NPK0     18.7813          0.7872      21.7     23.86    <.0001
+                           PI NPK20    18.4000          0.7872      21.7     23.37    <.0001
+                           PI NPK40    20.8875          0.7872      21.7     26.54    <.0001
+                           PI NPK60    20.6438          0.7872      21.7     26.23    <.0001
+
+                                           Differences of Least Squares Means                              
+                                                     Effect=irr*npk                                        
+
+             irr       npk       _irr      _npk      Estimate  Standard Error        DF   t Value  Pr > |t|
+             --------  --------  --------  --------  --------  --------------  --------  --------  --------
+             NPI       NPK0      NPI       NPK20      -2.0000          0.9861      30.0     -2.03    0.0515
+             NPI       NPK0      NPI       NPK40      -0.8061          1.0715      31.0     -0.75    0.4576
+             NPI       NPK0      NPI       NPK60      -1.0186          1.0715      31.0     -0.95    0.3492
+             NPI       NPK0      PI        NPK0        0.3227          1.1991      17.1      0.27    0.7910
+             NPI       NPK0      PI        NPK20       0.7040          1.1991      17.1      0.59    0.5648
+             NPI       NPK0      PI        NPK40      -1.7835          1.1991      17.1     -1.49    0.1551
+             NPI       NPK0      PI        NPK60      -1.5398          1.1991      17.1     -1.28    0.2162
+             NPI       NPK20     NPI       NPK40       1.1939          1.0715      31.0      1.11    0.2737
+             NPI       NPK20     NPI       NPK60       0.9814          1.0715      31.0      0.92    0.3668
+             NPI       NPK20     PI        NPK0        2.3227          1.1991      17.1      1.94    0.0694
+             NPI       NPK20     PI        NPK20       2.7040          1.1991      17.1      2.25    0.0375
+             NPI       NPK20     PI        NPK40       0.2165          1.1991      17.1      0.18    0.8588
+             NPI       NPK20     PI        NPK60       0.4602          1.1991      17.1      0.38    0.7058
+             NPI       NPK40     NPI       NPK60      -0.2125          1.1025      30.0     -0.19    0.8485
+             NPI       NPK40     PI        NPK0        1.1288          1.2703      19.7      0.89    0.3849
+             NPI       NPK40     PI        NPK20       1.5101          1.2703      19.7      1.19    0.2486
+             NPI       NPK40     PI        NPK40      -0.9774          1.2703      19.7     -0.77    0.4507
+             NPI       NPK40     PI        NPK60      -0.7337          1.2703      19.7     -0.58    0.5701
+             NPI       NPK60     PI        NPK0        1.3413          1.2703      19.7      1.06    0.3038
+             NPI       NPK60     PI        NPK20       1.7226          1.2703      19.7      1.36    0.1904
+             NPI       NPK60     PI        NPK40      -0.7649          1.2703      19.7     -0.60    0.5539
+             NPI       NPK60     PI        NPK60      -0.5212          1.2703      19.7     -0.41    0.6860
+             PI        NPK0      PI        NPK20       0.3813          0.7796      30.0      0.49    0.6284
+             PI        NPK0      PI        NPK40      -2.1063          0.7796      30.0     -2.70    0.0112
+             PI        NPK0      PI        NPK60      -1.8625          0.7796      30.0     -2.39    0.0234
+             PI        NPK20     PI        NPK40      -2.4875          0.7796      30.0     -3.19    0.0033
+             PI        NPK20     PI        NPK60      -2.2438          0.7796      30.0     -2.88    0.0073
+             PI        NPK40     PI        NPK60       0.2437          0.7796      30.0      0.31    0.7567
+
+                                                  Least Squares Means                        
+                                                  Effect=npk*variety                         
+
+                          npk*variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+                          -----------  --------  --------------  --------  --------  --------
+                          NPK0 J        18.0920          0.7921      24.7     22.84    <.0001
+                          NPK0 K        19.7932          0.7921      24.7     24.99    <.0001
+                          NPK20 J       19.8545          0.7921      24.7     25.07    <.0001
+                          NPK20 K       19.6495          0.7921      24.7     24.81    <.0001
+                          NPK40 J       20.2925          0.8338      28.8     24.34    <.0001
+                          NPK40 K       20.5050          0.8338      28.8     24.59    <.0001
+                          NPK60 J       20.1863          0.8338      28.8     24.21    <.0001
+                          NPK60 K       20.5800          0.8338      28.8     24.68    <.0001
+
+                                           Differences of Least Squares Means                              
+                                                   Effect=npk*variety                                      
+
+             npk       variety   _npk      _variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+             --------  --------  --------  --------  --------  --------------  --------  --------  --------
+             NPK0      J         NPK0      K          -1.7012          0.7888      42.0     -2.16    0.0368
+             NPK0      J         NPK20     J          -1.7625          0.8404      66.4     -2.10    0.0398
+             NPK0      J         NPK20     K          -1.5575          0.8404      66.4     -1.85    0.0683
+             NPK0      J         NPK40     J          -2.2005          0.8798      67.0     -2.50    0.0148
+             NPK0      J         NPK40     K          -2.4130          0.8798      67.0     -2.74    0.0078
+             NPK0      J         NPK60     J          -2.0943          0.8798      67.0     -2.38    0.0201
+             NPK0      J         NPK60     K          -2.4880          0.8798      67.0     -2.83    0.0062
+             NPK0      K         NPK20     J          -0.0612          0.8404      66.4     -0.07    0.9421
+             NPK0      K         NPK20     K           0.1437          0.8404      66.4      0.17    0.8647
+             NPK0      K         NPK40     J          -0.4993          0.8798      67.0     -0.57    0.5723
+             NPK0      K         NPK40     K          -0.7118          0.8798      67.0     -0.81    0.4214
+             NPK0      K         NPK60     J          -0.3930          0.8798      67.0     -0.45    0.6565
+             NPK0      K         NPK60     K          -0.7868          0.8798      67.0     -0.89    0.3744
+             NPK20     J         NPK20     K           0.2050          0.7888      42.0      0.26    0.7962
+             NPK20     J         NPK40     J          -0.4380          0.8798      67.0     -0.50    0.6202
+             NPK20     J         NPK40     K          -0.6505          0.8798      67.0     -0.74    0.4622
+             NPK20     J         NPK60     J          -0.3318          0.8798      67.0     -0.38    0.7073
+             NPK20     J         NPK60     K          -0.7255          0.8798      67.0     -0.82    0.4125
+             NPK20     K         NPK40     J          -0.6430          0.8798      67.0     -0.73    0.4674
+             NPK20     K         NPK40     K          -0.8555          0.8798      67.0     -0.97    0.3343
+             NPK20     K         NPK60     J          -0.5368          0.8798      67.0     -0.61    0.5438
+             NPK20     K         NPK60     K          -0.9305          0.8798      67.0     -1.06    0.2940
+             NPK40     J         NPK40     K          -0.2125          0.8473      42.0     -0.25    0.8032
+             NPK40     J         NPK60     J           0.1062          0.9027      66.4      0.12    0.9067
+             NPK40     J         NPK60     K          -0.2875          0.9027      66.4     -0.32    0.7511
+             NPK40     K         NPK60     J           0.3187          0.9027      66.4      0.35    0.7251
+             NPK40     K         NPK60     K          -0.0750          0.9027      66.4     -0.08    0.9340
+             NPK60     J         NPK60     K          -0.3937          0.8473      42.0     -0.46    0.6446
+
+                                                  Least Squares Means                        
+                                                  Effect=irr*variety                         
+
+                          irr*variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+                          -----------  --------  --------------  --------  --------  --------
+                          NPI J         20.0720          0.9027      14.1     22.24    <.0001
+                          NPI K         20.0483          0.9027      14.1     22.21    <.0001
+                          PI J          19.1406          0.6720      12.2     28.48    <.0001
+                          PI K          20.2156          0.6720      12.2     30.08    <.0001
+
+                                           Differences of Least Squares Means                              
+                                                   Effect=irr*variety                                      
+
+             irr       variety   _irr      _variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+             --------  --------  --------  --------  --------  --------------  --------  --------  --------
+             NPI       J         NPI       K           0.0238          0.6563      42.0      0.04    0.9713
+             NPI       J         PI        J           0.9314          1.0206       9.3      0.91    0.3846
+             NPI       J         PI        K          -0.1436          1.0206       9.3     -0.14    0.8911
+             NPI       K         PI        J           0.9076          1.0206       9.3      0.89    0.3963
+             NPI       K         PI        K          -0.1674          1.0206       9.3     -0.16    0.8733
+             PI        J         PI        K          -1.0750          0.4892      42.0     -2.20    0.0336
+
+                                                  Least Squares Means                          
+                                                Effect=irr*npk*variety                         
+
+                        irr*npk*variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+                        ---------------  --------  --------------  --------  --------  --------
+                        NPI NPK0 J        18.8840          1.1941      41.4     15.81    <.0001
+                        NPI NPK0 K        19.3240          1.1941      41.4     16.18    <.0001
+                        NPI NPK20 J       21.7840          1.1941      41.4     18.24    <.0001
+                        NPI NPK20 K       20.4240          1.1941      41.4     17.10    <.0001
+                        NPI NPK40 J       19.6976          1.3028      50.0     15.12    <.0001
+                        NPI NPK40 K       20.1226          1.3028      50.0     15.45    <.0001
+                        NPI NPK60 J       19.9226          1.3028      50.0     15.29    <.0001
+                        NPI NPK60 K       20.3226          1.3028      50.0     15.60    <.0001
+                        PI NPK0 J         17.3000          0.9268      38.8     18.67    <.0001
+                        PI NPK0 K         20.2625          0.9268      38.8     21.86    <.0001
+                        PI NPK20 J        17.9250          0.9268      38.8     19.34    <.0001
+                        PI NPK20 K        18.8750          0.9268      38.8     20.37    <.0001
+                        PI NPK40 J        20.8875          0.9268      38.8     22.54    <.0001
+                        PI NPK40 K        20.8875          0.9268      38.8     22.54    <.0001
+                        PI NPK60 J        20.4500          0.9268      38.8     22.07    <.0001
+                        PI NPK60 K        20.8375          0.9268      38.8     22.48    <.0001
+
+                                           Differences of Least Squares Means                                        
+                                                 Effect=irr*npk*variety                                              
+
+   irr       npk       variety   _irr      _npk      _variety  Estimate  Standard Error        DF   t Value  Pr > |t|
+   --------  --------  --------  --------  --------  --------  --------  --------------  --------  --------  --------
+   NPI       NPK0      J         NPI       NPK0      K          -0.4400          1.2376      42.0     -0.36    0.7240
+   NPI       NPK0      J         NPI       NPK20     J          -2.9000          1.3185      66.4     -2.20    0.0313
+   NPI       NPK0      J         NPI       NPK20     K          -1.5400          1.3185      66.4     -1.17    0.2470
+   NPI       NPK0      J         NPI       NPK40     J          -0.8136          1.4177      67.3     -0.57    0.5680
+   NPI       NPK0      J         NPI       NPK40     K          -1.2386          1.4177      67.3     -0.87    0.3854
+   NPI       NPK0      J         NPI       NPK60     J          -1.0386          1.4177      67.3     -0.73    0.4664
+   NPI       NPK0      J         NPI       NPK60     K          -1.4386          1.4177      67.3     -1.01    0.3139
+   NPI       NPK0      J         PI        NPK0      J           1.5840          1.4353      33.5      1.10    0.2777
+   NPI       NPK0      J         PI        NPK0      K          -1.3785          1.4353      33.5     -0.96    0.3437
+   NPI       NPK0      J         PI        NPK20     J           0.9590          1.4353      33.5      0.67    0.5086
+   NPI       NPK0      J         PI        NPK20     K           0.0090          1.4353      33.5      0.01    0.9950
+   NPI       NPK0      J         PI        NPK40     J          -2.0035          1.4353      33.5     -1.40    0.1720
+   NPI       NPK0      J         PI        NPK40     K          -2.0035          1.4353      33.5     -1.40    0.1720
+   NPI       NPK0      J         PI        NPK60     J          -1.5660          1.4353      33.5     -1.09    0.2830
+   NPI       NPK0      J         PI        NPK60     K          -1.9535          1.4353      33.5     -1.36    0.1826
+   NPI       NPK0      K         NPI       NPK20     J          -2.4600          1.3185      66.4     -1.87    0.0665
+   NPI       NPK0      K         NPI       NPK20     K          -1.1000          1.3185      66.4     -0.83    0.4071
+   NPI       NPK0      K         NPI       NPK40     J          -0.3736          1.4177      67.3     -0.26    0.7930
+   NPI       NPK0      K         NPI       NPK40     K          -0.7986          1.4177      67.3     -0.56    0.5751
+   NPI       NPK0      K         NPI       NPK60     J          -0.5986          1.4177      67.3     -0.42    0.6742
+   NPI       NPK0      K         NPI       NPK60     K          -0.9986          1.4177      67.3     -0.70    0.4836
+   NPI       NPK0      K         PI        NPK0      J           2.0240          1.4353      33.5      1.41    0.1677
+   NPI       NPK0      K         PI        NPK0      K          -0.9385          1.4353      33.5     -0.65    0.5177
+   NPI       NPK0      K         PI        NPK20     J           1.3990          1.4353      33.5      0.97    0.3367
+   NPI       NPK0      K         PI        NPK20     K           0.4490          1.4353      33.5      0.31    0.7564
+   NPI       NPK0      K         PI        NPK40     J          -1.5635          1.4353      33.5     -1.09    0.2838
+   NPI       NPK0      K         PI        NPK40     K          -1.5635          1.4353      33.5     -1.09    0.2838
+   NPI       NPK0      K         PI        NPK60     J          -1.1260          1.4353      33.5     -0.78    0.4383
+   NPI       NPK0      K         PI        NPK60     K          -1.5135          1.4353      33.5     -1.05    0.2992
+   NPI       NPK20     J         NPI       NPK20     K           1.3600          1.2376      42.0      1.10    0.2781
+   NPI       NPK20     J         NPI       NPK40     J           2.0864          1.4177      67.3      1.47    0.1458
+   NPI       NPK20     J         NPI       NPK40     K           1.6614          1.4177      67.3      1.17    0.2453
+   NPI       NPK20     J         NPI       NPK60     J           1.8614          1.4177      67.3      1.31    0.1936
+   NPI       NPK20     J         NPI       NPK60     K           1.4614          1.4177      67.3      1.03    0.3063
+   NPI       NPK20     J         PI        NPK0      J           4.4840          1.4353      33.5      3.12    0.0037
+   NPI       NPK20     J         PI        NPK0      K           1.5215          1.4353      33.5      1.06    0.2967
+   NPI       NPK20     J         PI        NPK20     J           3.8590          1.4353      33.5      2.69    0.0111
+   NPI       NPK20     J         PI        NPK20     K           2.9090          1.4353      33.5      2.03    0.0507
+   NPI       NPK20     J         PI        NPK40     J           0.8965          1.4353      33.5      0.62    0.5365
+   NPI       NPK20     J         PI        NPK40     K           0.8965          1.4353      33.5      0.62    0.5365
+   NPI       NPK20     J         PI        NPK60     J           1.3340          1.4353      33.5      0.93    0.3593
+   NPI       NPK20     J         PI        NPK60     K           0.9465          1.4353      33.5      0.66    0.5141
+   NPI       NPK20     K         NPI       NPK40     J           0.7264          1.4177      67.3      0.51    0.6100
+   NPI       NPK20     K         NPI       NPK40     K           0.3014          1.4177      67.3      0.21    0.8323
+   NPI       NPK20     K         NPI       NPK60     J           0.5014          1.4177      67.3      0.35    0.7247
+   NPI       NPK20     K         NPI       NPK60     K           0.1014          1.4177      67.3      0.07    0.9432
+   NPI       NPK20     K         PI        NPK0      J           3.1240          1.4353      33.5      2.18    0.0367
+   NPI       NPK20     K         PI        NPK0      K           0.1615          1.4353      33.5      0.11    0.9111
+   NPI       NPK20     K         PI        NPK20     J           2.4990          1.4353      33.5      1.74    0.0909
+   NPI       NPK20     K         PI        NPK20     K           1.5490          1.4353      33.5      1.08    0.2882
+   NPI       NPK20     K         PI        NPK40     J          -0.4635          1.4353      33.5     -0.32    0.7488
+   NPI       NPK20     K         PI        NPK40     K          -0.4635          1.4353      33.5     -0.32    0.7488
+   NPI       NPK20     K         PI        NPK60     J          -0.0260          1.4353      33.5     -0.02    0.9856
+   NPI       NPK20     K         PI        NPK60     K          -0.4135          1.4353      33.5     -0.29    0.7751
+   NPI       NPK40     J         NPI       NPK40     K          -0.4250          1.3837      42.0     -0.31    0.7602
+   NPI       NPK40     J         NPI       NPK60     J          -0.2250          1.4741      66.4     -0.15    0.8791
+   NPI       NPK40     J         NPI       NPK60     K          -0.6250          1.4741      66.4     -0.42    0.6729
+   NPI       NPK40     J         PI        NPK0      J           2.3976          1.5270      38.6      1.57    0.1245
+   NPI       NPK40     J         PI        NPK0      K          -0.5649          1.5270      38.6     -0.37    0.7134
+   NPI       NPK40     J         PI        NPK20     J           1.7726          1.5270      38.6      1.16    0.2528
+   NPI       NPK40     J         PI        NPK20     K           0.8226          1.5270      38.6      0.54    0.5932
+   NPI       NPK40     J         PI        NPK40     J          -1.1899          1.5270      38.6     -0.78    0.4406
+   NPI       NPK40     J         PI        NPK40     K          -1.1899          1.5270      38.6     -0.78    0.4406
+   NPI       NPK40     J         PI        NPK60     J          -0.7524          1.5270      38.6     -0.49    0.6250
+   NPI       NPK40     J         PI        NPK60     K          -1.1399          1.5270      38.6     -0.75    0.4599
+   NPI       NPK40     K         NPI       NPK60     J           0.2000          1.4741      66.4      0.14    0.8925
+   NPI       NPK40     K         NPI       NPK60     K          -0.2000          1.4741      66.4     -0.14    0.8925
+   NPI       NPK40     K         PI        NPK0      J           2.8226          1.5270      38.6      1.85    0.0722
+   NPI       NPK40     K         PI        NPK0      K          -0.1399          1.5270      38.6     -0.09    0.9274
+   NPI       NPK40     K         PI        NPK20     J           2.1976          1.5270      38.6      1.44    0.1582
+   NPI       NPK40     K         PI        NPK20     K           1.2476          1.5270      38.6      0.82    0.4189
+   NPI       NPK40     K         PI        NPK40     J          -0.7649          1.5270      38.6     -0.50    0.6192
+   NPI       NPK40     K         PI        NPK40     K          -0.7649          1.5270      38.6     -0.50    0.6192
+   NPI       NPK40     K         PI        NPK60     J          -0.3274          1.5270      38.6     -0.21    0.8313
+   NPI       NPK40     K         PI        NPK60     K          -0.7149          1.5270      38.6     -0.47    0.6423
+   NPI       NPK60     J         NPI       NPK60     K          -0.4000          1.3837      42.0     -0.29    0.7739
+   NPI       NPK60     J         PI        NPK0      J           2.6226          1.5270      38.6      1.72    0.0939
+   NPI       NPK60     J         PI        NPK0      K          -0.3399          1.5270      38.6     -0.22    0.8250
+   NPI       NPK60     J         PI        NPK20     J           1.9976          1.5270      38.6      1.31    0.1985
+   NPI       NPK60     J         PI        NPK20     K           1.0476          1.5270      38.6      0.69    0.4968
+   NPI       NPK60     J         PI        NPK40     J          -0.9649          1.5270      38.6     -0.63    0.5311
+   NPI       NPK60     J         PI        NPK40     K          -0.9649          1.5270      38.6     -0.63    0.5311
+   NPI       NPK60     J         PI        NPK60     J          -0.5274          1.5270      38.6     -0.35    0.7316
+   NPI       NPK60     J         PI        NPK60     K          -0.9149          1.5270      38.6     -0.60    0.5525
+   NPI       NPK60     K         PI        NPK0      J           3.0226          1.5270      38.6      1.98    0.0549
+   NPI       NPK60     K         PI        NPK0      K           0.0601          1.5270      38.6      0.04    0.9688
+   NPI       NPK60     K         PI        NPK20     J           2.3976          1.5270      38.6      1.57    0.1245
+   NPI       NPK60     K         PI        NPK20     K           1.4476          1.5270      38.6      0.95    0.3490
+   NPI       NPK60     K         PI        NPK40     J          -0.5649          1.5270      38.6     -0.37    0.7134
+   NPI       NPK60     K         PI        NPK40     K          -0.5649          1.5270      38.6     -0.37    0.7134
+   NPI       NPK60     K         PI        NPK60     J          -0.1274          1.5270      38.6     -0.08    0.9339
+   NPI       NPK60     K         PI        NPK60     K          -0.5149          1.5270      38.6     -0.34    0.7378
+   PI        NPK0      J         PI        NPK0      K          -2.9625          0.9784      42.0     -3.03    0.0042
+   PI        NPK0      J         PI        NPK20     J          -0.6250          1.0423      66.4     -0.60    0.5508
+   PI        NPK0      J         PI        NPK20     K          -1.5750          1.0423      66.4     -1.51    0.1355
+   PI        NPK0      J         PI        NPK40     J          -3.5875          1.0423      66.4     -3.44    0.0010
+   PI        NPK0      J         PI        NPK40     K          -3.5875          1.0423      66.4     -3.44    0.0010
+   PI        NPK0      J         PI        NPK60     J          -3.1500          1.0423      66.4     -3.02    0.0036
+   PI        NPK0      J         PI        NPK60     K          -3.5375          1.0423      66.4     -3.39    0.0012
+   PI        NPK0      K         PI        NPK20     J           2.3375          1.0423      66.4      2.24    0.0283
+   PI        NPK0      K         PI        NPK20     K           1.3875          1.0423      66.4      1.33    0.1877
+   PI        NPK0      K         PI        NPK40     J          -0.6250          1.0423      66.4     -0.60    0.5508
+   PI        NPK0      K         PI        NPK40     K          -0.6250          1.0423      66.4     -0.60    0.5508
+   PI        NPK0      K         PI        NPK60     J          -0.1875          1.0423      66.4     -0.18    0.8578
+   PI        NPK0      K         PI        NPK60     K          -0.5750          1.0423      66.4     -0.55    0.5830
+   PI        NPK20     J         PI        NPK20     K          -0.9500          0.9784      42.0     -0.97    0.3371
+   PI        NPK20     J         PI        NPK40     J          -2.9625          1.0423      66.4     -2.84    0.0059
+   PI        NPK20     J         PI        NPK40     K          -2.9625          1.0423      66.4     -2.84    0.0059
+   PI        NPK20     J         PI        NPK60     J          -2.5250          1.0423      66.4     -2.42    0.0182
+   PI        NPK20     J         PI        NPK60     K          -2.9125          1.0423      66.4     -2.79    0.0068
+   PI        NPK20     K         PI        NPK40     J          -2.0125          1.0423      66.4     -1.93    0.0578
+   PI        NPK20     K         PI        NPK40     K          -2.0125          1.0423      66.4     -1.93    0.0578
+   PI        NPK20     K         PI        NPK60     J          -1.5750          1.0423      66.4     -1.51    0.1355
+   PI        NPK20     K         PI        NPK60     K          -1.9625          1.0423      66.4     -1.88    0.0641
+   PI        NPK40     J         PI        NPK40     K          -0.0000          0.9784      42.0     -0.00    1.0000
+   PI        NPK40     J         PI        NPK60     J           0.4375          1.0423      66.4      0.42    0.6760
+   PI        NPK40     J         PI        NPK60     K           0.0500          1.0423      66.4      0.05    0.9619
+   PI        NPK40     K         PI        NPK60     J           0.4375          1.0423      66.4      0.42    0.6760
+   PI        NPK40     K         PI        NPK60     K           0.0500          1.0423      66.4      0.05    0.9619
+   PI        NPK60     J         PI        NPK60     K          -0.3875          0.9784      42.0     -0.40    0.6941

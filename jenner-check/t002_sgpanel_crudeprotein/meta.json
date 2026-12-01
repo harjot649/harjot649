@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sgpanel_crudeprotein",
+  "source_file": "Forage analysis combined DAP63.sas",
+  "source_blob_sha": "66967ed2f43f822588b1a78a9f5f959636bc8070",
+  "source_commit": "d68dbefd80486a170cc95878ed5807e352015c6f",
+  "notes": "Lines of the original script (inline data plus the first model/charts); data capped at 100 rows by autoexec; %include of pdmix800 omitted"
+}

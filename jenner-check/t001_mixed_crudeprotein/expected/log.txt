@@ -1,0 +1,48 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          *New code;
+4          *Data combined Forage 63 days Guar ;
+5
+6          Data data;
+7          input irr$ npk$ variety$ rep Crudeprotein adf ndf rfv tdn NELact NEMaint NEGain Ca P K Mg ndfd IVTdmd rfq Ash Lignin Fat RFQStarch NonFiber Esc Wsc ;
+8          datalines;
+137        ;
+NOTE: DATA WORK.DATA
+
+NOTE: Processing inline DATALINES (128 lines)
+
+NOTE: The data set WORK.DATA has 100 observations and 26 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+138        proc mixed data=data Method=REML;
+139
+140        class Irr NPK Variety Rep;
+141        model Crudeprotein= Irr NPk Variety
+142                  Irr*NPK  NPK*Variety  Irr*Variety
+143                  Irr*NPK*Variety /  ddfm=kr residual;
+144
+145        random rep rep*Irr rep*Irr*NPK   ;
+146
+147          lsmeans Irr / pdiff;
+148          lsmeans NPK / pdiff;
+149          lsmeans Variety / pdiff;
+150
+151        lsmeans Irr*NPK / pdiff;
+152        lsmeans NPK*Variety / pdiff;
+153        lsmeans Irr*Variety / pdiff;
+154        lsmeans Irr*NPK*Variety / pdiff;
+155        ods output lsmeans=yldLSMS;
+156          ods output diffs=yldDIF;
+157        title1 'Split block / rep is block,  fixed factors  -Kenward Rogers ddf';
+158        run;
+NOTE: PROC MIXED data=WORK.DATA
+
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_predicted.svg
+NOTE: ODS plot written: ./ods_output/mixed_residual_histogram_panel.svg
+NOTE: ODS plot written: ./ods_output/mixed_residuals_vs_obs_order.svg
+NOTE: ODS plot written: ./ods_output/mixed_qq_plot.svg
+NOTE: PROC MIXED ODS Graphics generated.
+NOTE: ODS OUTPUT: LSMeans written to 'WORK.YLDLSMS'.
+NOTE: ODS OUTPUT: Diffs written to 'WORK.YLDDIF'.
